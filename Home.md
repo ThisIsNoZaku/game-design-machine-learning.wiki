@@ -1,0 +1,1 @@
+This is a tool intended for use in aiding board game designers by allowing them to gain insights into their design via machine learning.
