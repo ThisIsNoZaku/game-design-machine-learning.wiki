@@ -1,0 +1,27 @@
+This document describes the meaning of names in the system.
+### Agent
+An **Agent** is a decision maker that exists outside of the rules of the game. In a physical game, this is the humans playing the game.
+
+Design-wise, a rule driven "automaton" would NOT be an **Agent**.
+
+### Automaton
+A rule-driven surrogate for a player
+
+### Entity
+An **Entity** is a discrete "thing" that exists within the game- a piece, a card, a character, etc.
+
+Things may or may not be Entities in different circumstances. For example, in a game of Yahtzee, the dice would not be Entities, as each die is interchangeable and all they do is generate random numbers. (In such a scenario, the rules would not even use 'dice', simply generate random numbers instead.) In a game like [The White Castle](https://boardgamegeek.com/boardgame/371942/the-white-castle), however, dice remember the values that they role and will exist in locations on the board. In this case, the dice themselves would be Entities.
+
+Broadly, an Entity will be something that is stateful in some way.
+
+### Globals
+Any stateful values that are not "attached" to anything else will be stored in the **Globals**. This includes things like turn order, the player whose turn it is, how many turns have passed.
+
+### Zone
+A **Zone** is a place where Entities can exist and/or which can contain other **Zones** and/or which can possess state.
+
+For example, the board in chess is a Zone, with each space a subzone of it.
+
+Zones _can_ be stateful, in a game like [Pandemic](https://boardgamegeek.com/boardgame/30549/pandemic) for example, the locations on the board themselves have state such as the number of disease cubes or the presence of a research center.
+
+What constitutes a Zone is very **broad**. Not only locations on a board, but hands of held cards, discard piles, supplies of limited pieces, etc.
