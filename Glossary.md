@@ -24,4 +24,4 @@ For example, the board in chess is a Zone, with each space a subzone of it.
 
 Zones _can_ be stateful, in a game like [Pandemic](https://boardgamegeek.com/boardgame/30549/pandemic) for example, the locations on the board themselves have state such as the number of disease cubes or the presence of a research center.
 
-What constitutes a Zone is very **broad**. Not only locations on a board, but hands of held cards, discard piles, supplies of limited pieces, etc.
+What constitutes a **Zone** is deliberately very broad. Not only locations on a board, but hands of held cards, discard piles, supplies of limited pieces, etc.
