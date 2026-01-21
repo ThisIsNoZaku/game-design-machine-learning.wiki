@@ -5,7 +5,9 @@ An **Agent** is a decision maker that exists outside of the rules of the game. I
 Design-wise, a rule driven "automaton" would NOT be an **Agent**.
 
 ### Automaton
-A rule-driven surrogate for a player
+A rule-driven surrogate for a player.
+
+Because **Automatons** exist within the rules of the game, they should be defined using rules and not as **Agents**.
 
 ### Entity
 An **Entity** is a discrete "thing" that exists within the game- a piece, a card, a character, etc.
@@ -18,10 +20,10 @@ Broadly, an Entity will be something that is stateful in some way.
 Any stateful values that are not "attached" to anything else will be stored in the **Globals**. This includes things like turn order, the player whose turn it is, how many turns have passed.
 
 ### Zone
-A **Zone** is a place where Entities can exist and/or which can contain other **Zones** and/or which can possess state.
+A **Zone** is a place where Entities can exist and/or which can contain other **Zones** and/or which are stateful.
 
-For example, the board in chess is a Zone, with each space a subzone of it.
+For example, the board in chess is a Zone, with each space a subzone of it. In a card game like Magic: The Gathering
 
-Zones _can_ be stateful, in a game like [Pandemic](https://boardgamegeek.com/boardgame/30549/pandemic) for example, the locations on the board themselves have state such as the number of disease cubes or the presence of a research center.
+Zones _can_ be, but are not required to be, stateful. in a game like [Pandemic](https://boardgamegeek.com/boardgame/30549/pandemic) for example, the locations on the board themselves have state such as the number of cubes there, the presence of a research center.
 
 What constitutes a **Zone** is deliberately very broad. Not only locations on a board, but hands of held cards, discard piles, supplies of limited pieces, etc.
