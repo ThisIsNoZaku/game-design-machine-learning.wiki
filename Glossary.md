@@ -7,7 +7,7 @@ Design-wise, a rule driven "automaton" would NOT be an **Agent**.
 ### Automaton
 A rule-driven surrogate for a player.
 
-Because **Automatons** exist within the rules of the game, they should be defined using rules and not as **Agents**.
+Because **Automatons** exist _within the rules of the game_, they should be defined using rules and not as [Agents](#Agents).
 
 ### Entity
 An **Entity** is a discrete "thing" that exists within the game- a piece, a card, a character, etc.
