@@ -2,8 +2,6 @@ This document describes the meaning of names in the system.
 ### Agent
 An **Agent** is a decision maker that exists outside of the rules of the game. In a physical game, this is the humans playing the game.
 
-Design-wise, a rule driven "automaton" would NOT be an **Agent**.
-
 ### Automaton
 A rule-driven surrogate for a player.
 
