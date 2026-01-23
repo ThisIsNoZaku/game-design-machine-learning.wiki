@@ -18,7 +18,7 @@ Broadly, an Entity will be something that is stateful in some way.
 A **Game Instance** encapsulates the information needed to execute a game, including a **Game Definition** describing the rules
 
 ### Game Model
-A **Game Model** is a superset of a **Game Definition**. Where a Definition contains the information to execute the game, the Model contains the information to allow Agents to effectively play it, such as value normalization/standardization, embeddings, etc.
+A **Game Model** is a superset of a **Game Definition**. Where a Definition contains the information to execute the game, the Model contains the information to allow Agents to train on it, such as value normalization/standardization, embeddings, etc.
 
 The Model may be frozen or unfrozen. When frozen, the model is immutable, it will not be updated as a result of play. 
 
