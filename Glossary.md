@@ -12,7 +12,7 @@ Because **Automatons** exist _within the rules of the game_, they should be defi
 ### Entity
 An **Entity** is a discrete "thing" that exists within the game- a piece, a card, a character, etc.
 
-Things may or may not be Entities in different circumstances. For example, in a game of Yahtzee, the dice would not be Entities, as each die is interchangeable and all they do is generate random numbers. (In such a scenario, the rules would not even use 'dice', simply generate random numbers instead.) In a game like [The White Castle](https://boardgamegeek.com/boardgame/371942/the-white-castle), however, dice remember the values that they role and will exist in locations on the board. In this case, the dice themselves would be Entities.
+Things may or may not be Entities in different circumstances. For example, in a game of Yahtzee, the dice would not be Entities, as each die is interchangeable and all they do is generate random numbers. (In such a scenario, the rules would not even use 'dice', simply generate random numbers instead.) In a game like [The White Castle](https://boardgamegeek.com/boardgame/371942/the-white-castle), however, dice remember the values that they roll and will exist in locations on the board. In this case, the dice themselves would be Entities.
 
 Broadly, an Entity will be something that is stateful in some way.
 
