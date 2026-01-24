@@ -17,7 +17,12 @@ Things may or may not be Entities in different circumstances. For example, in a 
 Broadly, an Entity will be something that is stateful in some way.
 
 ### Game Instance
-A **Game Instance** encapsulates the information needed to execute a game, including a **Game Definition** describing the rules
+A **Game Instance** encapsulates the stateful information needed to execute a game.
+
+### Learning Model
+A **Learning Model** contains the learned information about a game, such as property standardization, string vocabularies, embeddings and calculated encoding plan.
+
+The **Learning Model** is versioned to a particular **Game Definition**.
 
 ### Game Model
 A **Game Model** is a superset of a **Game Definition**. Where a Definition contains the information to execute the game, the Model contains the information to allow Agents to train on it, such as value normalization/standardization, embeddings, etc.
