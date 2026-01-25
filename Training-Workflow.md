@@ -14,4 +14,7 @@ For each Agent, either an empty learning model is created to begin training or a
 The Agents and dummies play the game. The actions and decisions are recorded for updating the learning model after training. 
 
 ### Step 5: Train Model
-Take the gameplay recordings and feed them to the Agents in learning model to update their networks.
+Take the gameplay recordings and feed them to the Agents to update their weights and update values in the learning model.
+
+### Step 6: Persist Learning
+Save the updated networks and model learnings.
