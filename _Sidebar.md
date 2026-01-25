@@ -1,5 +1,3 @@
 > Glossary
-
 > Workflows
-
-> >  Agent Training Workflow
+>>  Agent Training Workflow
