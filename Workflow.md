@@ -12,3 +12,6 @@ For each Agent, either an empty learning model is created to begin training or a
 
 ### Step 4: Play Game
 The Agents and dummies play the game. The actions and decisions are recorded for updating the learning model after training. 
+
+### Step 5: Train Model
+Take the gameplay recordings and feed them to the Agents in learning model to update their networks.
