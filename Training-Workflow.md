@@ -8,7 +8,7 @@ A "definition" is the full, expanded information for the game as expected by the
 The instance is the state of the game.
 
 ### Step 3B: Learning Models are initialized/loaded
-For each Agent, either an empty learning model is created to begin training or an existing model is loaded.
+For each Agent, either an new learning model is created to begin training or an existing model is loaded.
 
 ### Step 4: Play Game
 The Agents and dummies play the game. The actions and decisions are recorded for updating the learning model after training. 
