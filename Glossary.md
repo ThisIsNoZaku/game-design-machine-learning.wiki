@@ -9,6 +9,13 @@ A rule-driven surrogate for a player.
 
 Because **Automatons** exist _within the rules of the game_, they should be defined using rules and not as [Agents](#Agents).
 
+### Dummy
+A **Dummy** (as in "training dummy") is an Agent which makes decisions programmatically, rather than using a learning network.
+
+They are used to set baselines against which learning networks can be compared and trained.
+
+Dummies may also be combined with learning Agents to form hybrids, to customize Agent behavior without requiring further training.
+
 ### Entity
 An **Entity** is a discrete "thing" that exists within the game- a piece, a card, a character, etc.
 
@@ -30,7 +37,7 @@ A **Game Model** is a superset of a **Game Definition**. Where a Definition cont
 The Model may be frozen or unfrozen. When frozen, the model is immutable, it will not be updated as a result of play. 
 
 ### Globals
-Any stateful values that are not "attached" to anything else will be stored in the **Globals**. This includes things like turn order, the player whose turn it is, how many turns have passed.
+Any stateful values that are not "attached" to anything else will be stored in the **Globals**. This includes things like turn order, the player whose turn it is, how many turns have passed, etc.
 
 ### Zone
 A **Zone** is a place where Entities can exist and/or which can contain other **Zones** and/or which are stateful.
