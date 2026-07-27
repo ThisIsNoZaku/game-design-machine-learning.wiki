@@ -1,0 +1,1 @@
+When a rule set, game state and agents are packaged together for execution, they are contained within an Execution Environment.
